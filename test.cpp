@@ -1,16 +1,15 @@
 #include <iostream>
 using namespace std;
 
-int main()
-{
-  int arr[5] = {1, 2, 3};
+int* arrr(int *ar){
+  return ar;
+}
 
-  cout << arr[10];
+int main(){
 
-  // for (int i = 0; i < sizeof(arr) / sizeof(int) + 1; i++)
-  // {
-  //   cout << i[arr] << endl;
-  // }
+  int arr[] = {1,2,3,4,5,6};
+
+  arr = arrr(arr);
 
   return 0;
 }
